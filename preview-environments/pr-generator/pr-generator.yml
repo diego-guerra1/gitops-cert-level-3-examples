@@ -13,7 +13,7 @@ spec:
         repo: gitops-cert-level-3-examples
         # Labels is used to filter the PRs that you want to target. (optional)
         labels:
-        - preview
+        - preview-ready
       requeueAfterSeconds: 180
   template:
     metadata:
